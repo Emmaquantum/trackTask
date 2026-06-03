@@ -3,7 +3,7 @@
 A simple command line interface to manage your tasks.
 
 ## Project URL
-Project URL: https://github.com/Emmaquantum/trackTask
+Project URL: https://roadmap.sh/projects/task-tracker
 
 ## Usage
 - Add task: `node src/cli.js add "Buy milk"`
