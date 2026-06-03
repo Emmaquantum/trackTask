@@ -18,9 +18,9 @@ module.exports = (args) => {
     console.log(`\n Lista de tareas${filterStatus ? ` (${filterStatus})` : ''}:\n`);
     tasks.forEach(task => {
         const emojiStatus = {
-            'todo': '📝',
-            'in-progress': '⏳',
-            'done': '✅'
+            'todo': 'Pendiente',
+            'in-progress': 'En curso',
+            'done': '✅ Completada'
         }[task.status] || '';
         console.log(`[${task.id}] ${task.description} ${emojiStatus}`);
         console.log(`📅 Creada: ${new Date(task.createdAt).toLocaleString()}`);
